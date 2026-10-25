@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_GeoIPRedirect – Independent country redirects and database management.
+ *
+ * @package   SMCstylus_GeoIPRedirect
+ * @version   1.0.0
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-geoip-redirect
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="SMCstylus_GeoIPRedirect::section" title="GeoIP Redirect" module="SMCstylus_GeoIPRedirect" parent="SMCstylus_MainCore::root" sortOrder="240" resource="Magento_Backend::admin"/>
+        <add id="SMCstylus_GeoIPRedirect::source" title="GeoIP Source" module="SMCstylus_GeoIPRedirect" parent="SMCstylus_GeoIPRedirect::section" action="adminhtml/system_config/edit/section/smc_geoip_source" sortOrder="10" resource="SMCstylus_GeoIPRedirect::source"/>
+        <add id="SMCstylus_GeoIPRedirect::redirect" title="Redirect Rules" module="SMCstylus_GeoIPRedirect" parent="SMCstylus_GeoIPRedirect::section" action="adminhtml/system_config/edit/section/smc_geoip_redirect" sortOrder="20" resource="SMCstylus_GeoIPRedirect::redirect"/>
+        <add id="SMCstylus_GeoIPRedirect::mmdb" title="MaxMind Database" module="SMCstylus_GeoIPRedirect" parent="SMCstylus_GeoIPRedirect::section" action="smcgeoipredirect/mmdb/index" sortOrder="30" resource="SMCstylus_GeoIPRedirect::mmdb"/>
+        <add id="SMCstylus_GeoIPRedirect::statistics" title="Statistics" module="SMCstylus_GeoIPRedirect" parent="SMCstylus_GeoIPRedirect::section" action="smcgeoipredirect/statistics/index" sortOrder="40" resource="SMCstylus_GeoIPRedirect::statistics"/>
+        <add id="SMCstylus_GeoIPRedirect::help" title="Help" module="SMCstylus_GeoIPRedirect" parent="SMCstylus_GeoIPRedirect::section" action="smcgeoipredirect/help/index" sortOrder="50" resource="SMCstylus_GeoIPRedirect::help"/>
+        <add id="SMCstylus_GeoIPRedirect::about" title="About" module="SMCstylus_GeoIPRedirect" parent="SMCstylus_GeoIPRedirect::section" action="smcgeoipredirect/about/index" sortOrder="60" resource="SMCstylus_GeoIPRedirect::about"/>
+    </menu>
+</config>

@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+auth.json
+*.log
+*.sql
+*.sql.gz
+*.pem
+*.key
+*.mmdb
+vendor/
+node_modules/
+var/
+generated/

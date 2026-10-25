@@ -1,0 +1,153 @@
+0 disables lookup caching. Maximum 604800 (7 days). Uses the Magento cache backend.,0 disattiva la cache. Massimo 604800 (7 giorni). Usa la cache Magento.
+A country can appear only once in the rules.,Un paese può comparire una sola volta nelle regole.
+About,Informazioni
+Add country rule,Aggiungi regola paese
+Additional excluded path prefixes,Prefissi di percorso esclusi aggiuntivi
+"Aggregated eligible requests, including cache hits. No IP addresses, cookies or full URLs are stored. History is retained for 90 days.","Richieste idonee aggregate, incluse quelle dalla cache. Nessun IP, cookie o URL completo memorizzato. Storico conservato per 90 giorni."
+An MMDB update is already running.,Un aggiornamento MMDB è già in corso.
+Apply,Applica
+Automatic updates,Aggiornamenti automatici
+Cache lifetime (seconds),Durata cache (secondi)
+Cloudflare country header,Intestazione paese Cloudflare
+Collect statistics,Raccogli statistiche
+Could not queue the MMDB refresh. Check Magento cron and database connectivity.,Impossibile accodare l’aggiornamento MMDB. Verifica cron Magento e connessione al database.
+Countries and destinations,Paesi e destinazioni
+Country,Paese
+Country (ISO code or *),Paese (codice ISO o *)
+Country detection runs locally. No connection to an external GeoIP platform.,Il paese viene rilevato localmente. Nessuna connessione a una piattaforma GeoIP esterna.
+Country routing,Instradamento per paese
+Country to subdomain rules,Regole da paese a sottodominio
+"Credentials are encrypted by Magento and masked in admin. Cron checks the update queue every five minutes. Automatic updates can run daily, weekly or monthly. Off disables automatic downloads but still allows a manual queue request.","Le credenziali sono cifrate da Magento e mascherate nell’admin. Cron verifica la coda ogni cinque minuti. Aggiornamenti automatici giornalieri, settimanali o mensili. Disattivandoli restano possibili le richieste manuali."
+"Cron downloads directly from MaxMind over HTTPS, validates the database and replaces it atomically. The previous database stays available if the update fails.","Cron scarica direttamente da MaxMind via HTTPS, valida il database e lo sostituisce atomicamente. In caso di errore resta disponibile quello precedente."
+Daily,Ogni giorno
+"Daily counters by country, destination and outcome without visitor identifiers.","Contatori giornalieri per paese, destinazione ed esito senza identificativi dei visitatori."
+"Daily counters only: country, destination host and outcome. No IP addresses, cookies or full URLs. Retained for 90 days.","Solo contatori giornalieri: paese, host di destinazione ed esito. Nessun IP, cookie o URL completo. Conservazione di 90 giorni."
+Database available,Database disponibile
+Database build (UTC),Data di creazione del database (UTC)
+Database missing or invalid,Database assente o non valido
+Database type,Tipo di database
+Database updates,Aggiornamenti del database
+Destination,Destinazione
+Details,Dettagli
+"Downloads use the fixed MaxMind HTTPS endpoint. Only the country database is extracted, validated and atomically activated. A lock prevents simultaneous updates. Failed scheduled downloads retry after one hour and leave the existing database intact.","I download usano l’indirizzo HTTPS fisso MaxMind. Solo il database paesi viene estratto, validato e attivato atomicamente. Un blocco impedisce aggiornamenti simultanei. I download pianificati falliti vengono ritentati dopo un’ora mantenendo il database esistente."
+Each rule requires a country and a subdomain.,Ogni regola richiede un paese e un sottodominio.
+Enable country redirects,Attiva i reindirizzamenti per paese
+Evaluated,Valutate
+Example: RO → ro. Use * for other countries and unknown locations. The path and query string are preserved. A provider failure leaves the visitor on the current page.,"Esempio: RO → ro. Usa * per altri paesi e posizioni sconosciute. Percorso e parametri URL vengono conservati. Se il provider non funziona, il visitatore resta sulla pagina corrente."
+Exclusions,Esclusioni
+Fallback provider,Provider di riserva
+File size,Dimensione file
+Finished (UTC),Completato (UTC)
+Full-page cache and deployment,Cache pagina e distribuzione
+GeoIP Redirect,GeoIP Redirect
+GeoIP Redirect — About,GeoIP Redirect — Informazioni
+GeoIP Redirect — Help,GeoIP Redirect — Guida
+GeoIP Redirect — MaxMind Database,GeoIP Redirect — Database MaxMind
+GeoIP Redirect — Rules,GeoIP Redirect — Regole
+GeoIP Redirect — Source,GeoIP Redirect — Sorgente
+GeoIP Redirect — Statistics,GeoIP Redirect — Statistiche
+GeoIP Source,Sorgente GeoIP
+Getting started,Primi passi
+Help,Guida
+"Hostname only, for example example.com. Also matches www.example.com. Regional subdomains are never redirected.","Solo nome host, ad esempio example.com. Include anche www.example.com. I sottodomini regionali non vengono mai reindirizzati."
+IP address,Indirizzo IP
+Independent country redirects with local MaxMind updates and aggregated statistics.,Reindirizzamenti indipendenti per paese con aggiornamenti MaxMind locali e statistiche aggregate.
+Invalid setting value.,Valore impostazione non valido.
+Invalid value for %1. Check the field instructions.,Valore non valido per %1. Verifica le istruzioni del campo.
+Last 30 days,Ultimi 30 giorni
+Last 7 days,Ultimi 7 giorni
+Last 90 days,Ultimi 90 giorni
+Last file update (UTC),Ultimo aggiornamento file (UTC)
+Last refresh job,Ultima attività di aggiornamento
+Local geolocation,Geolocalizzazione locale
+Log lookup errors,Registra errori di localizzazione
+Lookup caching uses Magento cache and hashed keys. A TTL of zero disables it. Replacing the MMDB invalidates lookup keys automatically. Rule edits take effect without waiting for lookup cache expiry.,La cache di localizzazione usa Magento e chiavi hash. TTL zero la disattiva. Sostituire MMDB invalida automaticamente le chiavi. Le modifiche alle regole si applicano senza attendere la scadenza della cache.
+Lookup provider and cache,Provider di localizzazione e cache
+MMDB file path,Percorso file MMDB
+MMDB refresh queued. Magento cron will process it within five minutes.,Aggiornamento MMDB accodato. Cron Magento lo elaborerà entro cinque minuti.
+MMDB updates,Aggiornamenti MMDB
+Manual queue and scheduled HTTPS downloads with validation and atomic replacement.,Coda manuale e download HTTPS pianificati con validazione e sostituzione atomica.
+MaxMind Database,Database MaxMind
+MaxMind MMDB or trusted Cloudflare headers. No external GeoIP platform is required.,MMDB MaxMind o intestazioni Cloudflare attendibili. Nessuna piattaforma GeoIP esterna necessaria.
+MaxMind account ID,ID account MaxMind
+MaxMind database,Database MaxMind
+MaxMind database and updates,Database MaxMind e aggiornamenti
+MaxMind license key,Chiave di licenza MaxMind
+MaxMind local MMDB,MMDB MaxMind locale
+MaxMind resolves public IPv4 and IPv6 addresses locally. Cloudflare mode accepts CF-IPCountry only from a configured trusted proxy; use MaxMind as its fallback if needed. Forwarded client IPs are checked from right to left through the trusted proxy chain.,MaxMind localizza IPv4 e IPv6 pubblici localmente. Cloudflare accetta CF-IPCountry solo da un proxy attendibile configurato; MaxMind può fare da riserva. Gli IP inoltrati vengono verificati da destra a sinistra nella catena proxy.
+Monthly,Ogni mese
+No fallback,Nessuna riserva
+No matching rule,Nessuna regola corrispondente
+No refresh has been requested yet.,Nessun aggiornamento ancora richiesto.
+No requests recorded for this period. Statistics start when an eligible request reaches this module.,Nessuna richiesta registrata nel periodo. Le statistiche iniziano quando una richiesta idonea raggiunge il modulo.
+"No visitor IP, full URL or tracking cookie is stored in statistics. Daily cleanup keeps 90 days. Turn collection off in Redirect Rules; existing counters remain until normal retention removes them.","Le statistiche non memorizzano IP, URL completi o cookie di tracciamento. La pulizia giornaliera conserva 90 giorni. Disattiva la raccolta nelle regole; i contatori esistenti restano fino alla scadenza."
+Off,Disattivato
+"One prefix per line, starting with /. Checkout, customer, REST, GraphQL, admin, assets and store switching are always excluded. POST and AJAX requests are never redirected.","Un prefisso per riga, iniziando con /. Checkout, cliente, REST, GraphQL, admin, risorse e cambio negozio sono sempre esclusi. Richieste POST e AJAX mai reindirizzate."
+One proxy IP or CIDR range per line. Empty means forwarded headers are ignored. Only trust proxies that append or replace X-Forwarded-For and remove forged CF-IPCountry headers.,Un IP proxy o intervallo CIDR per riga. Vuoto significa ignorare le intestazioni inoltrate. Fidati solo dei proxy che aggiungono o sostituiscono X-Forwarded-For e rimuovono CF-IPCountry falsificati.
+Only GET/HEAD storefront requests on the source domain are eligible.,Sono idonee solo le richieste GET/HEAD del negozio sul dominio sorgente.
+Open GeoIP Source. Select MaxMind and enter the path to a country MMDB under Magento var.,Apri Sorgente GeoIP. Seleziona MaxMind e inserisci il percorso di un MMDB paesi sotto Magento var.
+Open GeoIP source settings,Apri impostazioni sorgente GeoIP
+"Open Redirect Rules. Set the source hostname, add country-to-subdomain rows, then enable redirects. Disable any previous country redirect module.","Apri Regole di reindirizzamento. Imposta l’host sorgente, aggiungi regole paese-sottodominio e attiva i reindirizzamenti. Disattiva il precedente modulo."
+Outcome,Esito
+"Path under Magento var, ending in .mmdb. Default: var/smcstylus/geoip/GeoLite2-Country.mmdb.","Percorso sotto Magento var, terminante in .mmdb. Predefinito: var/smcstylus/geoip/GeoLite2-Country.mmdb."
+Period,Periodo
+Primary provider,Provider principale
+Private statistics,Statistiche senza identificativi
+"Provider errors keep the visitor on the current page. Checkout, customer, APIs, admin, assets, store switching, POST and AJAX requests are excluded. Add custom path prefixes or enable crawler exclusion in Redirect Rules.","Gli errori del provider lasciano il visitatore sulla pagina corrente. Checkout, cliente, API, admin, risorse, cambio negozio, POST e AJAX sono esclusi. Aggiungi prefissi personalizzati o esclusione bot nelle regole."
+Provider unavailable,Provider non disponibile
+Providers and cache,Provider e cache
+Queue secure refresh,Accoda aggiornamento sicuro
+RO → ro sends a visitor from Romania to ro.example.com. The * row handles other countries and unknown locations. Regional subdomains never redirect again. Paths and query strings are preserved; all redirects use HTTP 302 with no-store headers.,RO → ro invia un visitatore romeno a ro.example.com. * copre altri paesi e posizioni sconosciute. I sottodomini regionali non reindirizzano nuovamente. Percorso e parametri conservati; tutti i redirect usano HTTP 302 con no-store.
+Records sanitized operational errors without visitor addresses or credentials.,Registra errori operativi senza indirizzi dei visitatori o credenziali.
+Redirect Rules,Regole di reindirizzamento
+Redirect rules,Regole di reindirizzamento
+Redirected,Reindirizzate
+Request totals,Totali richieste
+Requested (UTC),Richiesto (UTC)
+Requests,Richieste
+Requires Magento cron. Manual refresh is available on the MaxMind Database page.,Richiede cron Magento. L’aggiornamento manuale è disponibile nella pagina Database MaxMind.
+Rules and exclusions,Regole ed esclusioni
+Safe redirects,Reindirizzamenti sicuri
+Save your MaxMind account ID and license key first.,Salva prima ID account MaxMind e chiave di licenza.
+Settings apply globally to the source domain. There is no redirect cookie: every eligible root-domain visit is evaluated again.,Le impostazioni valgono globalmente per il dominio sorgente. Nessun cookie di redirect: ogni visita idonea al dominio principale viene rivalutata.
+Skip search engines and bots,Ignora motori di ricerca e bot
+Skips common crawler user agents.,Ignora gli user agent dei crawler comuni.
+Source domain,Dominio sorgente
+Started (UTC),Avviato (UTC)
+Statistics,Statistiche
+Status,Stato
+Stored encrypted. Leave the masked value unchanged to keep it.,Memorizzato cifrato. Lascia il valore mascherato invariato per conservarlo.
+Stored encrypted. Only used to download GeoLite2-Country directly from MaxMind over HTTPS.,Memorizzata cifrata. Usata solo per scaricare GeoLite2-Country direttamente da MaxMind via HTTPS.
+Subdomain,Sottodominio
+Temporary redirects preserve the path and query string and run before the Magento page cache.,I reindirizzamenti temporanei conservano percorso e parametri e vengono eseguiti prima della cache pagina Magento.
+"Test an IP from GeoIP Source, then check the storefront and Statistics.","Prova un IP da Sorgente GeoIP, poi verifica negozio e statistiche."
+Test lookup,Prova localizzazione
+Test saved settings,Prova impostazioni salvate
+Tests saved settings without redirecting or recording statistics. Cloudflare headers are not simulated.,Prova le impostazioni salvate senza redirect o statistiche. Le intestazioni Cloudflare non vengono simulate.
+"The MMDB page shows availability, file size, build date and last job status. A warning appears for databases older than 35 days. A queued job needs a working Magento cron.","La pagina MMDB mostra disponibilità, dimensione, data di creazione e stato dell’ultima attività. Un avviso compare dopo 35 giorni. Un’attività in coda richiede cron Magento funzionante."
+The database is older than 35 days. Configure MaxMind credentials and refresh it.,Il database ha più di 35 giorni. Configura le credenziali MaxMind e aggiornalo.
+The database is stored in this Magento installation. No external GeoIP platform is required.,Il database è in questa installazione Magento. Nessuna piattaforma GeoIP esterna necessaria.
+The initial install imports existing georedirect country-map settings when present and preserves the original values. New settings are never overwritten. Disable the previous redirect module to prevent two handlers from running.,La prima installazione importa le impostazioni georedirect esistenti conservando gli originali. Le nuove impostazioni non vengono sovrascritte. Disattiva il modulo precedente per evitare due meccanismi contemporanei.
+"The redirect runs before Magento built-in full-page cache. If Varnish or a CDN serves the source hostname without reaching PHP, configure that hostname to bypass its page cache. Regional storefront pages may remain cached.","Il redirect precede la cache integrata Magento. Se Varnish o un CDN serve il dominio sorgente senza PHP, escludi quel dominio dalla cache pagina. Le pagine regionali possono restare in cache."
+"To download updates, save your own MaxMind account ID and license key. Open MaxMind Database and queue a secure refresh.",Per gli aggiornamenti salva ID account MaxMind e chiave personali. Apri Database MaxMind e accoda un aggiornamento sicuro.
+Today (UTC),Oggi (UTC)
+Trust only your actual proxies. They must remove forged country headers and append or replace X-Forwarded-For. Never trust the whole Internet or an arbitrary client-supplied header.,Fidati solo dei tuoi proxy reali. Devono rimuovere intestazioni paese falsificate e aggiungere o sostituire X-Forwarded-For. Non fidarti di tutto Internet o di intestazioni arbitrarie del client.
+Trusted proxies,Proxy attendibili
+Unknown,Sconosciuto
+"Use a two-letter country code or *, and a valid subdomain label.",Usa un codice paese di due lettere o * e un’etichetta sottodominio valida.
+Used when the primary provider cannot locate the visitor.,Usato quando il provider principale non può localizzare il visitatore.
+"View today, 7, 30 or 90 days of evaluated requests, redirects, unmatched rules and unavailable providers. Counters group by country and destination host. Excluded requests are not counted. All dates use UTC.","Visualizza richieste valutate, redirect, regole non corrispondenti e provider indisponibili per oggi, 7, 30 o 90 giorni. Contatori per paese e destinazione. Richieste escluse non conteggiate. Date in UTC."
+Weekly,Ogni settimana
+failed,Fallito
+no_match,Nessuna regola
+queued,In coda
+redirect,Reindirizzamento
+running,In corso
+succeeded,Riuscito
+unavailable,Non disponibile
+Enter a valid IPv4 or IPv6 address.,Inserisci un indirizzo IPv4 o IPv6 valido.
+Country: %1. Provider: %2. Matching destination: %3.,Paese: %1. Provider: %2. Destinazione: %3.
+No redirect,Nessun reindirizzamento
+No provider is configured.,Nessun provider configurato.
+"The local MaxMind database is missing, unreadable or invalid.","Il database MaxMind locale è assente, illeggibile o non valido."
+"Update failed. Check MaxMind credentials, HTTPS connectivity and var directory permissions. The previous database was retained.","Aggiornamento fallito. Verifica credenziali MaxMind, HTTPS e permessi della cartella var. Il database precedente è stato conservato."

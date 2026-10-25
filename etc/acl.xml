@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_GeoIPRedirect – Independent country redirects and database management.
+ *
+ * @package   SMCstylus_GeoIPRedirect
+ * @version   1.0.0
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-geoip-redirect
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Acl/etc/acl.xsd">
+    <acl><resources><resource id="Magento_Backend::admin"><resource id="SMCstylus_MainCore::root"><resource id="SMCstylus_GeoIPRedirect::root" title="GeoIP Redirect" sortOrder="240">
+        <resource id="SMCstylus_GeoIPRedirect::source" title="GeoIP Source" sortOrder="10"/>
+        <resource id="SMCstylus_GeoIPRedirect::redirect" title="Redirect Rules" sortOrder="20"/>
+        <resource id="SMCstylus_GeoIPRedirect::mmdb" title="MaxMind Database" sortOrder="30"/>
+        <resource id="SMCstylus_GeoIPRedirect::statistics" title="Statistics" sortOrder="40"/>
+        <resource id="SMCstylus_GeoIPRedirect::help" title="Help" sortOrder="50"/>
+        <resource id="SMCstylus_GeoIPRedirect::about" title="About" sortOrder="60"/>
+    </resource></resource></resource></resources></acl>
+</config>

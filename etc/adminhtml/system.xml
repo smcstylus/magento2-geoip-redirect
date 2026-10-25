@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_GeoIPRedirect – Independent country redirects and database management.
+ *
+ * @package   SMCstylus_GeoIPRedirect
+ * @version   1.0.0
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-geoip-redirect
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+<system>
+<section id="smc_geoip_source" translate="label" sortOrder="240" showInDefault="1" showInWebsite="0" showInStore="0"><label>GeoIP Redirect — Source</label><tab>smcstylus</tab><resource>SMCstylus_GeoIPRedirect::source</resource>
+<group id="general" translate="label" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="0"><label>Lookup provider and cache</label>
+<field id="provider" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="0"><label>Primary provider</label><source_model>SMCstylus\GeoIPRedirect\Model\Config\Source\Provider</source_model><backend_model>SMCstylus\GeoIPRedirect\Model\Config\Backend\Setting</backend_model><comment>Country detection runs locally. No connection to an external GeoIP platform.</comment></field>
+<field id="fallback" translate="label comment" type="select" sortOrder="20" showInDefault="1" showInWebsite="0" showInStore="0"><label>Fallback provider</label><source_model>SMCstylus\GeoIPRedirect\Model\Config\Source\Fallback</source_model><backend_model>SMCstylus\GeoIPRedirect\Model\Config\Backend\Setting</backend_model><comment>Used when the primary provider cannot locate the visitor.</comment></field>
+<field id="cache_ttl" translate="label comment" type="text" sortOrder="30" showInDefault="1" showInWebsite="0" showInStore="0"><label>Cache lifetime (seconds)</label><backend_model>SMCstylus\GeoIPRedirect\Model\Config\Backend\Setting</backend_model><comment>0 disables lookup caching. Maximum 604800 (7 days). Uses the Magento cache backend.</comment></field>
+<field id="trusted_proxies" translate="label comment" type="textarea" sortOrder="40" showInDefault="1" showInWebsite="0" showInStore="0"><label>Trusted proxies</label><backend_model>SMCstylus\GeoIPRedirect\Model\Config\Backend\Setting</backend_model><comment>One proxy IP or CIDR range per line. Empty means forwarded headers are ignored. Only trust proxies that append or replace X-Forwarded-For and remove forged CF-IPCountry headers.</comment></field>
+</group><group id="maxmind" translate="label" sortOrder="20" showInDefault="1" showInWebsite="0" showInStore="0"><label>MaxMind database and updates</label>
+<field id="path" translate="label comment" type="text" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="0"><label>MMDB file path</label><backend_model>SMCstylus\GeoIPRedirect\Model\Config\Backend\Setting</backend_model><comment>Path under Magento var, ending in .mmdb. Default: var/smcstylus/geoip/GeoLite2-Country.mmdb.</comment></field>
+<field id="account" translate="label comment" type="obscure" sortOrder="20" showInDefault="1" showInWebsite="0" showInStore="0"><label>MaxMind account ID</label><backend_model>Magento\Config\Model\Config\Backend\Encrypted</backend_model><comment>Stored encrypted. Leave the masked value unchanged to keep it.</comment></field>
+<field id="license" translate="label comment" type="obscure" sortOrder="30" showInDefault="1" showInWebsite="0" showInStore="0"><label>MaxMind license key</label><backend_model>Magento\Config\Model\Config\Backend\Encrypted</backend_model><comment>Stored encrypted. Only used to download GeoLite2-Country directly from MaxMind over HTTPS.</comment></field>
+<field id="frequency" translate="label comment" type="select" sortOrder="40" showInDefault="1" showInWebsite="0" showInStore="0"><label>Automatic updates</label><source_model>SMCstylus\GeoIPRedirect\Model\Config\Source\Frequency</source_model><backend_model>SMCstylus\GeoIPRedirect\Model\Config\Backend\Setting</backend_model><comment>Requires Magento cron. Manual refresh is available on the MaxMind Database page.</comment></field>
+</group><group id="diagnostics" translate="label" sortOrder="30" showInDefault="1" showInWebsite="0" showInStore="0"><label>Test lookup</label>
+<field id="test" translate="label comment" type="text" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="0"><label>IP address</label><frontend_model>SMCstylus\GeoIPRedirect\Block\Adminhtml\Config\Test</frontend_model><comment>Tests saved settings without redirecting or recording statistics. Cloudflare headers are not simulated.</comment></field>
+</group>
+</section>
+<section id="smc_geoip_redirect" translate="label" sortOrder="241" showInDefault="1" showInWebsite="0" showInStore="0"><label>GeoIP Redirect — Rules</label><tab>smcstylus</tab><resource>SMCstylus_GeoIPRedirect::redirect</resource>
+<group id="general" translate="label" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="0"><label>Redirect rules</label>
+<field id="enabled" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="0"><label>Enable country redirects</label><source_model>Magento\Config\Model\Config\Source\Yesno</source_model><backend_model>SMCstylus\GeoIPRedirect\Model\Config\Backend\Setting</backend_model><comment>Only GET/HEAD storefront requests on the source domain are eligible.</comment></field>
+<field id="domain" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="0" showInStore="0"><label>Source domain</label><backend_model>SMCstylus\GeoIPRedirect\Model\Config\Backend\Setting</backend_model><comment>Hostname only, for example example.com. Also matches www.example.com. Regional subdomains are never redirected.</comment></field>
+<field id="rules" translate="label comment" type="text" sortOrder="30" showInDefault="1" showInWebsite="0" showInStore="0"><label>Country to subdomain rules</label><backend_model>SMCstylus\GeoIPRedirect\Model\Config\Backend\Rules</backend_model><frontend_model>SMCstylus\GeoIPRedirect\Block\Adminhtml\Config\Rules</frontend_model><comment>Example: RO → ro. Use * for other countries and unknown locations. The path and query string are preserved. A provider failure leaves the visitor on the current page.</comment></field>
+<field id="statistics" translate="label comment" type="select" sortOrder="40" showInDefault="1" showInWebsite="0" showInStore="0"><label>Collect statistics</label><source_model>Magento\Config\Model\Config\Source\Yesno</source_model><backend_model>SMCstylus\GeoIPRedirect\Model\Config\Backend\Setting</backend_model><comment>Daily counters only: country, destination host and outcome. No IP addresses, cookies or full URLs. Retained for 90 days.</comment></field>
+<field id="logging" translate="label comment" type="select" sortOrder="50" showInDefault="1" showInWebsite="0" showInStore="0"><label>Log lookup errors</label><source_model>Magento\Config\Model\Config\Source\Yesno</source_model><backend_model>SMCstylus\GeoIPRedirect\Model\Config\Backend\Setting</backend_model><comment>Records sanitized operational errors without visitor addresses or credentials.</comment></field>
+</group><group id="exclusions" translate="label" sortOrder="20" showInDefault="1" showInWebsite="0" showInStore="0"><label>Exclusions</label>
+<field id="bots" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="0"><label>Skip search engines and bots</label><source_model>Magento\Config\Model\Config\Source\Yesno</source_model><backend_model>SMCstylus\GeoIPRedirect\Model\Config\Backend\Setting</backend_model><comment>Skips common crawler user agents.</comment></field>
+<field id="paths" translate="label comment" type="textarea" sortOrder="20" showInDefault="1" showInWebsite="0" showInStore="0"><label>Additional excluded path prefixes</label><backend_model>SMCstylus\GeoIPRedirect\Model\Config\Backend\Setting</backend_model><comment>One prefix per line, starting with /. Checkout, customer, REST, GraphQL, admin, assets and store switching are always excluded. POST and AJAX requests are never redirected.</comment></field>
+</group>
+</section>
+</system>
+</config>

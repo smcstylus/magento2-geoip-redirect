@@ -1,0 +1,47 @@
+<?php
+/**
+ * SMCstylus_GeoIPRedirect – Independent country redirects and database management.
+ *
+ * @package   SMCstylus_GeoIPRedirect
+ * @version   1.0.0
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-geoip-redirect
+ */
+/** @var \SMCstylus\GeoIPRedirect\Block\Adminhtml\Statistics $block */
+$rows = $block->rows();
+$totals = ['redirect' => 0, 'no_match' => 0, 'unavailable' => 0];
+foreach ($rows as $row) { $totals[$row['outcome']] = ($totals[$row['outcome']] ?? 0) + (int)$row['hits']; }
+?>
+<div class="admin__fieldset">
+    <p><?= $block->escapeHtml(__('Aggregated eligible requests, including cache hits. No IP addresses, cookies or full URLs are stored. History is retained for 90 days.')) ?></p>
+    <form method="get" action="<?= $block->escapeUrl($block->getUrl('smcgeoipredirect/statistics/index')) ?>">
+        <label for="geoip-days"><?= $block->escapeHtml(__('Period')) ?></label>
+        <select class="admin__control-select" id="geoip-days" name="days">
+            <?php foreach ([1 => __('Today (UTC)'), 7 => __('Last 7 days'), 30 => __('Last 30 days'), 90 => __('Last 90 days')] as $days => $label): ?>
+                <option value="<?= (int)$days ?>" <?= $days === $block->days() ? 'selected' : '' ?>><?= $block->escapeHtml($label) ?></option>
+            <?php endforeach; ?>
+        </select>
+        <button type="submit" class="action-default"><?= $block->escapeHtml(__('Apply')) ?></button>
+    </form>
+    <h2><?= $block->escapeHtml(__('Request totals')) ?></h2>
+    <table class="data-grid"><thead><tr>
+        <?php foreach ([__('Evaluated'), __('Redirected'), __('No matching rule'), __('Provider unavailable')] as $label): ?><th class="data-grid-th"><?= $block->escapeHtml($label) ?></th><?php endforeach; ?>
+    </tr></thead><tbody><tr>
+        <?php foreach ([array_sum($totals), $totals['redirect'], $totals['no_match'], $totals['unavailable']] as $count): ?><td><?= $block->escapeHtml(number_format($count)) ?></td><?php endforeach; ?>
+    </tr></tbody></table>
+    <h2><?= $block->escapeHtml(__('Countries and destinations')) ?></h2>
+    <?php if (!$rows): ?><p><?= $block->escapeHtml(__('No requests recorded for this period. Statistics start when an eligible request reaches this module.')) ?></p><?php else: ?>
+    <table class="data-grid"><thead><tr>
+        <?php foreach ([__('Country'), __('Destination'), __('Outcome'), __('Requests')] as $label): ?><th class="data-grid-th"><?= $block->escapeHtml($label) ?></th><?php endforeach; ?>
+    </tr></thead><tbody>
+        <?php foreach ($rows as $row): ?><tr>
+            <td><?= $block->escapeHtml($row['country'] === '--' ? __('Unknown') : $row['country']) ?></td>
+            <td><?= $block->escapeHtml($row['destination'] ?: '—') ?></td>
+            <td><?= $block->escapeHtml(__($row['outcome'])) ?></td>
+            <td><?= $block->escapeHtml(number_format((int)$row['hits'])) ?></td>
+        </tr><?php endforeach; ?>
+    </tbody></table>
+    <?php endif; ?>
+</div>

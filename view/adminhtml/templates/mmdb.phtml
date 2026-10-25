@@ -1,0 +1,46 @@
+<?php
+/**
+ * SMCstylus_GeoIPRedirect – Independent country redirects and database management.
+ *
+ * @package   SMCstylus_GeoIPRedirect
+ * @version   1.0.0
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-geoip-redirect
+ */
+/** @var \SMCstylus\GeoIPRedirect\Block\Adminhtml\Mmdb $block */
+$status = $block->status();
+$job = $block->job();
+?>
+<div class="admin__fieldset">
+    <h2><?= $block->escapeHtml(__('MaxMind database')) ?></h2>
+    <p><?= $block->escapeHtml(__('The database is stored in this Magento installation. No external GeoIP platform is required.')) ?></p>
+    <div class="message <?= $status['available'] ? 'message-success' : 'message-warning' ?>">
+        <?= $block->escapeHtml($status['available'] ? __('Database available') : __('Database missing or invalid')) ?>
+    </div>
+    <?php if ($status['available']): ?>
+        <table class="data-grid"><tbody>
+        <?php foreach ([(string)__('Database type') => $status['type'], (string)__('File size') => number_format($status['size'] / 1048576, 2) . ' MiB', (string)__('Last file update (UTC)') => $status['updated'], (string)__('Database build (UTC)') => $status['build']] as $label => $value): ?>
+            <tr><th class="data-grid-th"><?= $block->escapeHtml($label) ?></th><td><?= $block->escapeHtml($value) ?></td></tr>
+        <?php endforeach; ?>
+        </tbody></table>
+        <?php if ($status['stale']): ?><p class="message message-warning"><?= $block->escapeHtml(__('The database is older than 35 days. Configure MaxMind credentials and refresh it.')) ?></p><?php endif; ?>
+    <?php endif; ?>
+    <p><a href="<?= $block->escapeUrl($block->getUrl('adminhtml/system_config/edit', ['section' => 'smc_geoip_source'])) ?>"><?= $block->escapeHtml(__('Open GeoIP source settings')) ?></a></p>
+    <form method="post" action="<?= $block->escapeUrl($block->getUrl('smcgeoipredirect/mmdb/refresh')) ?>">
+        <?= $block->getBlockHtml('formkey') ?>
+        <button type="submit" class="action-primary"><span><?= $block->escapeHtml(__('Queue secure refresh')) ?></span></button>
+    </form>
+    <p><?= $block->escapeHtml(__('Cron downloads directly from MaxMind over HTTPS, validates the database and replaces it atomically. The previous database stays available if the update fails.')) ?></p>
+    <h2><?= $block->escapeHtml(__('Last refresh job')) ?></h2>
+    <?php if (!$job): ?>
+        <p><?= $block->escapeHtml(__('No refresh has been requested yet.')) ?></p>
+    <?php else: ?>
+        <table class="data-grid"><tbody>
+        <?php foreach (['status' => __('Status'), 'requested_at' => __('Requested (UTC)'), 'started_at' => __('Started (UTC)'), 'finished_at' => __('Finished (UTC)'), 'error' => __('Details')] as $key => $label): ?>
+            <?php if (isset($job[$key])): ?><tr><th class="data-grid-th"><?= $block->escapeHtml($label) ?></th><td><?= $block->escapeHtml(__($job[$key])) ?></td></tr><?php endif; ?>
+        <?php endforeach; ?>
+        </tbody></table>
+    <?php endif; ?>
+</div>

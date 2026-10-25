@@ -1,0 +1,57 @@
+{
+  "name": "smcstylus/module-geoip-redirect",
+  "description": "Independent country redirects for Magento 2 with local MaxMind updates and privacy-friendly statistics.",
+  "type": "magento2-module",
+  "version": "1.0.0",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-zlib": "*",
+    "magento/framework": "*",
+    "magento/module-config": "*",
+    "magento/module-store": "*",
+    "magento/module-page-cache": "*",
+    "geoip2/geoip2": "^2.13 || ^3.0",
+    "symfony/http-foundation": "^5.4 || ^6.0 || ^7.0",
+    "smcstylus/module-main-core": ">=1.8.4"
+  },
+  "autoload": {
+    "files": [
+      "registration.php"
+    ],
+    "psr-4": {
+      "SMCstylus\\GeoIPRedirect\\": ""
+    }
+  },
+  "homepage": "https://github.com/smcstylus/magento2-geoip-redirect",
+  "support": {
+    "issues": "https://github.com/smcstylus/magento2-geoip-redirect/issues",
+    "source": "https://github.com/smcstylus/magento2-geoip-redirect"
+  },
+  "extra": {
+    "smcstylus": {
+      "release_date": "2026-10-25",
+      "magento": {
+        "min": "2.4.6",
+        "maxTested": "2.4.6-p15",
+        "edition": [
+          "CE",
+          "EE"
+        ]
+      },
+      "php": {
+        "min": "8.1",
+        "maxTested": "8.1"
+      },
+      "requires": [
+        "SMCstylus_MainCore>=1.8.4"
+      ],
+      "urls": {
+        "repository": "https://github.com/smcstylus/magento2-geoip-redirect",
+        "docs": "https://github.com/smcstylus/magento2-geoip-redirect#readme",
+        "changelog": "https://github.com/smcstylus/magento2-geoip-redirect/blob/main/CHANGELOG.md"
+      }
+    }
+  }
+}

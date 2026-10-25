@@ -1,0 +1,16 @@
+{
+    "smc_geoip_daily": {
+        "column": {
+            "entity_id": true,
+            "day": true,
+            "country": true,
+            "destination": true,
+            "outcome": true,
+            "hits": true
+        },
+        "constraint": {
+            "PRIMARY": true,
+            "SMC_GEOIP_DAILY_BUCKET": true
+        }
+    }
+}

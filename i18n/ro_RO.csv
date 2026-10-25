@@ -1,0 +1,153 @@
+0 disables lookup caching. Maximum 604800 (7 days). Uses the Magento cache backend.,0 dezactivează cache-ul. Maxim 604800 (7 zile). Folosește cache-ul Magento.
+A country can appear only once in the rules.,O țară poate apărea o singură dată în reguli.
+About,Despre
+Add country rule,Adaugă regulă de țară
+Additional excluded path prefixes,Prefixe de cale excluse suplimentar
+"Aggregated eligible requests, including cache hits. No IP addresses, cookies or full URLs are stored. History is retained for 90 days.","Cereri eligibile agregate, inclusiv cele din cache. Nu se stochează IP-uri, cookie-uri sau URL-uri complete. Istoricul se păstrează 90 de zile."
+An MMDB update is already running.,O actualizare MMDB rulează deja.
+Apply,Aplică
+Automatic updates,Actualizări automate
+Cache lifetime (seconds),Durata cache-ului (secunde)
+Cloudflare country header,Antet de țară Cloudflare
+Collect statistics,Colectează statistici
+Could not queue the MMDB refresh. Check Magento cron and database connectivity.,Actualizarea MMDB nu a putut fi programată. Verifică cron-ul Magento și conexiunea la baza de date.
+Countries and destinations,Țări și destinații
+Country,Țară
+Country (ISO code or *),Țară (cod ISO sau *)
+Country detection runs locally. No connection to an external GeoIP platform.,Detectarea țării rulează local. Fără conexiune la o platformă GeoIP externă.
+Country routing,Rutare după țară
+Country to subdomain rules,Reguli țară către subdomeniu
+"Credentials are encrypted by Magento and masked in admin. Cron checks the update queue every five minutes. Automatic updates can run daily, weekly or monthly. Off disables automatic downloads but still allows a manual queue request.","Credențialele sunt criptate de Magento și mascate în admin. Cron verifică coada la cinci minute. Actualizările automate pot fi zilnice, săptămânale sau lunare. Dezactivarea oprește descărcările automate, dar permite cererile manuale."
+"Cron downloads directly from MaxMind over HTTPS, validates the database and replaces it atomically. The previous database stays available if the update fails.","Cron descarcă direct de la MaxMind prin HTTPS, validează baza și o înlocuiește atomic. Baza anterioară rămâne disponibilă dacă actualizarea eșuează."
+Daily,Zilnic
+"Daily counters by country, destination and outcome without visitor identifiers.","Contoare zilnice pe țară, destinație și rezultat, fără identificatori ai vizitatorilor."
+"Daily counters only: country, destination host and outcome. No IP addresses, cookies or full URLs. Retained for 90 days.","Doar contoare zilnice: țară, gazdă destinație și rezultat. Fără IP-uri, cookie-uri sau URL-uri complete. Păstrare 90 de zile."
+Database available,Bază de date disponibilă
+Database build (UTC),Data construirii bazei (UTC)
+Database missing or invalid,Bază de date lipsă sau invalidă
+Database type,Tipul bazei de date
+Database updates,Actualizări ale bazei de date
+Destination,Destinație
+Details,Detalii
+"Downloads use the fixed MaxMind HTTPS endpoint. Only the country database is extracted, validated and atomically activated. A lock prevents simultaneous updates. Failed scheduled downloads retry after one hour and leave the existing database intact.","Descărcările folosesc adresa HTTPS fixă MaxMind. Doar baza de țări este extrasă, validată și activată atomic. Un blocaj previne actualizările simultane. Descărcările automate eșuate se reîncearcă după o oră și păstrează baza existentă."
+Each rule requires a country and a subdomain.,Fiecare regulă necesită o țară și un subdomeniu.
+Enable country redirects,Activează redirecționările după țară
+Evaluated,Evaluate
+Example: RO → ro. Use * for other countries and unknown locations. The path and query string are preserved. A provider failure leaves the visitor on the current page.,"Exemplu: RO → ro. Folosește * pentru alte țări și locații necunoscute. Calea și parametrii URL sunt păstrați. Dacă furnizorul eșuează, vizitatorul rămâne pe pagina curentă."
+Exclusions,Excluderi
+Fallback provider,Furnizor de rezervă
+File size,Dimensiune fișier
+Finished (UTC),Finalizat (UTC)
+Full-page cache and deployment,Cache de pagină și instalare
+GeoIP Redirect,GeoIP Redirect
+GeoIP Redirect — About,GeoIP Redirect — Despre
+GeoIP Redirect — Help,GeoIP Redirect — Ajutor
+GeoIP Redirect — MaxMind Database,GeoIP Redirect — Baza MaxMind
+GeoIP Redirect — Rules,GeoIP Redirect — Reguli
+GeoIP Redirect — Source,GeoIP Redirect — Sursă
+GeoIP Redirect — Statistics,GeoIP Redirect — Statistici
+GeoIP Source,Sursa GeoIP
+Getting started,Primii pași
+Help,Ajutor
+"Hostname only, for example example.com. Also matches www.example.com. Regional subdomains are never redirected.","Doar numele gazdei, de exemplu example.com. Include și www.example.com. Subdomeniile regionale nu sunt redirecționate."
+IP address,Adresă IP
+Independent country redirects with local MaxMind updates and aggregated statistics.,"Redirecționări independente după țară, cu actualizări MaxMind locale și statistici agregate."
+Invalid setting value.,Valoare de setare invalidă.
+Invalid value for %1. Check the field instructions.,Valoare invalidă pentru %1. Verifică instrucțiunile câmpului.
+Last 30 days,Ultimele 30 de zile
+Last 7 days,Ultimele 7 zile
+Last 90 days,Ultimele 90 de zile
+Last file update (UTC),Ultima actualizare a fișierului (UTC)
+Last refresh job,Ultima sarcină de actualizare
+Local geolocation,Geolocalizare locală
+Log lookup errors,Jurnalizează erorile de localizare
+Lookup caching uses Magento cache and hashed keys. A TTL of zero disables it. Replacing the MMDB invalidates lookup keys automatically. Rule edits take effect without waiting for lookup cache expiry.,Cache-ul localizărilor folosește Magento și chei hash. TTL zero îl dezactivează. Înlocuirea MMDB invalidează automat cheile. Modificările regulilor se aplică fără să aștepte expirarea cache-ului.
+Lookup provider and cache,Furnizor de localizare și cache
+MMDB file path,Calea fișierului MMDB
+MMDB refresh queued. Magento cron will process it within five minutes.,Actualizarea MMDB a fost pusă în coadă. Cron-ul Magento o va procesa în cinci minute.
+MMDB updates,Actualizări MMDB
+Manual queue and scheduled HTTPS downloads with validation and atomic replacement.,"Coadă manuală și descărcări HTTPS programate, cu validare și înlocuire atomică."
+MaxMind Database,Baza de date MaxMind
+MaxMind MMDB or trusted Cloudflare headers. No external GeoIP platform is required.,MMDB MaxMind sau antete Cloudflare de încredere. Nu necesită platformă GeoIP externă.
+MaxMind account ID,ID cont MaxMind
+MaxMind database,Baza de date MaxMind
+MaxMind database and updates,Baza MaxMind și actualizări
+MaxMind license key,Cheie de licență MaxMind
+MaxMind local MMDB,MMDB MaxMind local
+MaxMind resolves public IPv4 and IPv6 addresses locally. Cloudflare mode accepts CF-IPCountry only from a configured trusted proxy; use MaxMind as its fallback if needed. Forwarded client IPs are checked from right to left through the trusted proxy chain.,MaxMind localizează local adrese IPv4 și IPv6 publice. Modul Cloudflare acceptă CF-IPCountry doar de la un proxy de încredere configurat; poți folosi MaxMind ca rezervă. IP-urile transmise sunt verificate de la dreapta la stânga prin lanțul proxy-urilor.
+Monthly,Lunar
+No fallback,Fără rezervă
+No matching rule,Fără regulă potrivită
+No refresh has been requested yet.,Nu a fost cerută încă nicio actualizare.
+No requests recorded for this period. Statistics start when an eligible request reaches this module.,Nu există cereri înregistrate pentru această perioadă. Statisticile încep când o cerere eligibilă ajunge la modul.
+"No visitor IP, full URL or tracking cookie is stored in statistics. Daily cleanup keeps 90 days. Turn collection off in Redirect Rules; existing counters remain until normal retention removes them.","Statisticile nu stochează IP-uri, URL-uri complete sau cookie-uri de urmărire. Curățarea zilnică păstrează 90 de zile. Oprește colectarea din Reguli de redirecționare; contoarele existente rămân până la expirarea perioadei de păstrare."
+Off,Dezactivat
+"One prefix per line, starting with /. Checkout, customer, REST, GraphQL, admin, assets and store switching are always excluded. POST and AJAX requests are never redirected.","Un prefix pe linie, începând cu /. Checkout, client, REST, GraphQL, admin, resursele și schimbarea magazinului sunt excluse permanent. Cererile POST și AJAX nu sunt redirecționate."
+One proxy IP or CIDR range per line. Empty means forwarded headers are ignored. Only trust proxies that append or replace X-Forwarded-For and remove forged CF-IPCountry headers.,Un IP de proxy sau interval CIDR pe linie. Gol înseamnă că antetele transmise sunt ignorate. Ai încredere doar în proxy-uri care completează sau înlocuiesc X-Forwarded-For și elimină antetele CF-IPCountry falsificate.
+Only GET/HEAD storefront requests on the source domain are eligible.,Sunt eligibile doar cererile GET/HEAD din magazin pe domeniul sursă.
+Open GeoIP Source. Select MaxMind and enter the path to a country MMDB under Magento var.,Deschide Sursa GeoIP. Selectează MaxMind și introdu calea către un MMDB de țări din Magento var.
+Open GeoIP source settings,Deschide setările sursei GeoIP
+"Open Redirect Rules. Set the source hostname, add country-to-subdomain rows, then enable redirects. Disable any previous country redirect module.","Deschide Reguli de redirecționare. Setează domeniul sursă, adaugă reguli țară-subdomeniu și activează redirecționările. Dezactivează modulul de redirecționare anterior."
+Outcome,Rezultat
+"Path under Magento var, ending in .mmdb. Default: var/smcstylus/geoip/GeoLite2-Country.mmdb.","Cale din Magento var, terminată în .mmdb. Implicit: var/smcstylus/geoip/GeoLite2-Country.mmdb."
+Period,Perioadă
+Primary provider,Furnizor principal
+Private statistics,Statistici fără identificatori
+"Provider errors keep the visitor on the current page. Checkout, customer, APIs, admin, assets, store switching, POST and AJAX requests are excluded. Add custom path prefixes or enable crawler exclusion in Redirect Rules.","Erorile furnizorului păstrează vizitatorul pe pagina curentă. Checkout, client, API, admin, resursele, schimbarea magazinului, POST și AJAX sunt excluse. Adaugă prefixe proprii sau excluderea roboților în Reguli de redirecționare."
+Provider unavailable,Furnizor indisponibil
+Providers and cache,Furnizori și cache
+Queue secure refresh,Programează actualizarea sigură
+RO → ro sends a visitor from Romania to ro.example.com. The * row handles other countries and unknown locations. Regional subdomains never redirect again. Paths and query strings are preserved; all redirects use HTTP 302 with no-store headers.,RO → ro trimite un vizitator din România la ro.example.com. Regula * acoperă celelalte țări și locațiile necunoscute. Subdomeniile regionale nu redirecționează din nou. Calea și parametrii sunt păstrați; toate redirecturile folosesc HTTP 302 cu no-store.
+Records sanitized operational errors without visitor addresses or credentials.,Înregistrează erori operaționale fără adresele vizitatorilor sau credențiale.
+Redirect Rules,Reguli de redirecționare
+Redirect rules,Reguli de redirecționare
+Redirected,Redirecționate
+Request totals,Totaluri cereri
+Requested (UTC),Solicitat (UTC)
+Requests,Cereri
+Requires Magento cron. Manual refresh is available on the MaxMind Database page.,Necesită cron Magento. Actualizarea manuală este disponibilă în pagina Baza de date MaxMind.
+Rules and exclusions,Reguli și excluderi
+Safe redirects,Redirecționări sigure
+Save your MaxMind account ID and license key first.,Salvează mai întâi ID-ul contului MaxMind și cheia de licență.
+Settings apply globally to the source domain. There is no redirect cookie: every eligible root-domain visit is evaluated again.,Setările se aplică global domeniului sursă. Nu există cookie de redirect: fiecare vizită eligibilă pe domeniul principal este evaluată din nou.
+Skip search engines and bots,Ignoră motoarele de căutare și roboții
+Skips common crawler user agents.,Ignoră agenții uzuali ai roboților de indexare.
+Source domain,Domeniu sursă
+Started (UTC),Început (UTC)
+Statistics,Statistici
+Status,Stare
+Stored encrypted. Leave the masked value unchanged to keep it.,Stocat criptat. Lasă valoarea mascată neschimbată pentru a o păstra.
+Stored encrypted. Only used to download GeoLite2-Country directly from MaxMind over HTTPS.,Stocată criptat. Folosită doar pentru descărcarea GeoLite2-Country direct de la MaxMind prin HTTPS.
+Subdomain,Subdomeniu
+Temporary redirects preserve the path and query string and run before the Magento page cache.,Redirecționările temporare păstrează calea și parametrii și rulează înaintea cache-ului de pagină Magento.
+"Test an IP from GeoIP Source, then check the storefront and Statistics.","Testează un IP din Sursa GeoIP, apoi verifică magazinul și Statisticile."
+Test lookup,Testează localizarea
+Test saved settings,Testează setările salvate
+Tests saved settings without redirecting or recording statistics. Cloudflare headers are not simulated.,Testează setările salvate fără redirect sau statistici. Antetele Cloudflare nu sunt simulate.
+"The MMDB page shows availability, file size, build date and last job status. A warning appears for databases older than 35 days. A queued job needs a working Magento cron.","Pagina MMDB arată disponibilitatea, dimensiunea, data bazei și starea ultimei sarcini. Bazele mai vechi de 35 de zile primesc avertisment. O sarcină în coadă necesită cron Magento funcțional."
+The database is older than 35 days. Configure MaxMind credentials and refresh it.,Baza de date are peste 35 de zile. Configurează credențialele MaxMind și actualizeaz-o.
+The database is stored in this Magento installation. No external GeoIP platform is required.,Baza de date se află în această instalare Magento. Nu necesită o platformă GeoIP externă.
+The initial install imports existing georedirect country-map settings when present and preserves the original values. New settings are never overwritten. Disable the previous redirect module to prevent two handlers from running.,"La prima instalare se importă setările georedirect existente, dacă sunt prezente, păstrând valorile originale. Setările noi nu sunt suprascrise. Dezactivează modulul anterior ca să nu ruleze două mecanisme."
+"The redirect runs before Magento built-in full-page cache. If Varnish or a CDN serves the source hostname without reaching PHP, configure that hostname to bypass its page cache. Regional storefront pages may remain cached.","Redirectul rulează înaintea cache-ului Magento integrat. Dacă Varnish sau un CDN servește domeniul sursă fără PHP, configurează acel domeniu să ocolească cache-ul de pagină. Paginile regionale pot rămâne în cache."
+"To download updates, save your own MaxMind account ID and license key. Open MaxMind Database and queue a secure refresh.","Pentru actualizări, salvează propriul ID de cont MaxMind și cheia de licență. Deschide Baza de date MaxMind și programează actualizarea sigură."
+Today (UTC),Astăzi (UTC)
+Trust only your actual proxies. They must remove forged country headers and append or replace X-Forwarded-For. Never trust the whole Internet or an arbitrary client-supplied header.,Ai încredere doar în proxy-urile tale reale. Acestea trebuie să elimine antetele de țară falsificate și să completeze sau înlocuiască X-Forwarded-For. Nu considera de încredere întregul internet sau un antet arbitrar trimis de client.
+Trusted proxies,Proxy-uri de încredere
+Unknown,Necunoscut
+"Use a two-letter country code or *, and a valid subdomain label.",Folosește un cod de țară din două litere sau * și o etichetă validă de subdomeniu.
+Used when the primary provider cannot locate the visitor.,Folosit când furnizorul principal nu poate localiza vizitatorul.
+"View today, 7, 30 or 90 days of evaluated requests, redirects, unmatched rules and unavailable providers. Counters group by country and destination host. Excluded requests are not counted. All dates use UTC.","Vezi cererile evaluate, redirecturile, regulile nepotrivite și furnizorii indisponibili pentru azi, 7, 30 sau 90 de zile. Contoarele sunt grupate pe țară și destinație. Cererile excluse nu se numără. Datele folosesc UTC."
+Weekly,Săptămânal
+failed,Eșuat
+no_match,Fără regulă
+queued,În coadă
+redirect,Redirecționare
+running,În desfășurare
+succeeded,Reușit
+unavailable,Indisponibil
+Enter a valid IPv4 or IPv6 address.,Introdu o adresă IPv4 sau IPv6 validă.
+Country: %1. Provider: %2. Matching destination: %3.,Țară: %1. Furnizor: %2. Destinație potrivită: %3.
+No redirect,Fără redirecționare
+No provider is configured.,Nu este configurat niciun furnizor.
+"The local MaxMind database is missing, unreadable or invalid.","Baza MaxMind locală lipsește, nu poate fi citită sau este invalidă."
+"Update failed. Check MaxMind credentials, HTTPS connectivity and var directory permissions. The previous database was retained.","Actualizarea a eșuat. Verifică credențialele MaxMind, conexiunea HTTPS și permisiunile directorului var. Baza anterioară a fost păstrată."
