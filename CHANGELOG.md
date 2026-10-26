@@ -2,6 +2,11 @@
 
 All notable changes follow [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.1] - 2026-10-25
+
+### Fixed
+- Declare the module icon in Composer metadata so MainCore 1.10.1 can display installed modules independently of the remote registry.
+
 ## [1.0.0] - 2026-10-25
 
 ### Fixed
