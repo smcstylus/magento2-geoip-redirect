@@ -4,7 +4,7 @@
  * SMCstylus_GeoIPRedirect – Independent country redirects and database management.
  *
  * @package   SMCstylus_GeoIPRedirect
- * @version   1.0.1
+ * @version   1.0.2
  * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
  * @copyright Copyright (c) 2026 Mihai Calin Simion
  * @license   MIT, see the LICENSE file
@@ -12,5 +12,5 @@
  */
 -->
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
-    <module name="SMCstylus_GeoIPRedirect" setup_version="1.0.1"><sequence><module name="Magento_Store"/><module name="Magento_Config"/><module name="Magento_PageCache"/><module name="SMCstylus_MainCore"/></sequence></module>
+    <module name="SMCstylus_GeoIPRedirect" setup_version="1.0.2"><sequence><module name="Magento_Store"/><module name="Magento_Config"/><module name="Magento_PageCache"/><module name="SMCstylus_MainCore"/></sequence></module>
 </config>

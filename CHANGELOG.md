@@ -2,6 +2,12 @@
 
 All notable changes follow [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.2] - 2026-10-26
+
+### Changed
+
+- README reorganized on the shared SMCstylus model: feature cards, install steps (prerequisites, first run, update), screenshots inside their sections, configuration defaults and where things are.
+
 ## [1.0.1] - 2026-10-25
 
 ### Fixed
