@@ -223,14 +223,15 @@ application. Re-enable a previous redirect module only if it is intentionally re
 
 ## Links
 
-- [Repository](https://github.com/smcstylus/magento2-geoip-redirect)
-- [Documentation](https://github.com/smcstylus/magento2-geoip-redirect#readme)
-- [Changelog](https://github.com/smcstylus/magento2-geoip-redirect/blob/main/CHANGELOG.md)
-- [Issues](https://github.com/smcstylus/magento2-geoip-redirect/issues)
+- Repository: <https://github.com/smcstylus/magento2-geoip-redirect>
+- Changelog: [CHANGELOG.md](CHANGELOG.md)
+- Issues: <https://github.com/smcstylus/magento2-geoip-redirect/issues>
 - [MaxMind database updates](https://dev.maxmind.com/geoip/updating-databases/)
 
 ## License
 
-[MIT](LICENSE) © Mihai Calin Simion · [simion.mihai.calin@gmail.com](mailto:simion.mihai.calin@gmail.com) · [smcstylus.com](https://smcstylus.com) · [github.com/smcstylus](https://github.com/smcstylus)
+MIT. See [LICENSE](LICENSE).
 
 MaxMind databases have their own terms and are not distributed with this module.
+
+© Mihai Calin Simion · [simion.mihai.calin@gmail.com](mailto:simion.mihai.calin@gmail.com) · [smcstylus.com](https://smcstylus.com) · [github.com/smcstylus](https://github.com/smcstylus)
