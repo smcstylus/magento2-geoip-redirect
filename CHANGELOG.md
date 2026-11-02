@@ -2,6 +2,12 @@
 
 All notable changes follow [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.3] - 2026-11-02
+
+### Fixed
+
+- MaxMind settings: the browser no longer fills the database path, account id or license key with the administrator's saved login. Needs SMCstylus Main Core 1.21.0.
+
 ## [1.0.2] - 2026-10-26
 
 ### Changed
