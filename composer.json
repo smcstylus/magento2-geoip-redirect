@@ -45,7 +45,7 @@
         "maxTested": "8.1"
       },
       "requires": [
-        "SMCstylus_MainCore>=1.8.4"
+        "SMCstylus_MainCore>=1.21.0"
       ],
       "urls": {
         "repository": "https://github.com/smcstylus/magento2-geoip-redirect",
